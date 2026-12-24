@@ -74,12 +74,12 @@ visualization, statistics, basic machine learning, and reporting.
 **Status: Completed**
 
 ### M7 - Reporting & Export
-- [ ] Analysis summary
-- [ ] Export cleaned datasets
-- [ ] Export charts
-- [ ] Generate analysis reports
+- [x] Analysis summary
+- [x] Export cleaned datasets
+- [x] Export charts
+- [x] Generate analysis reports
 
-**Status: Planned**
+**Status: Completed**
 
 ### M8 - Final Integration & Release
 - [ ] Application-wide integration
