@@ -33,25 +33,26 @@ visualization, statistics, basic machine learning, and reporting.
 **Status: Completed**
 
 ### M3 - Data Cleaning
-- [ ] Handle missing values
-- [ ] Remove duplicate rows
-- [ ] Rename and drop columns
-- [ ] Change data types
-- [ ] Handle outliers
-- [ ] Cleaning preview and confirmation
-- [ ] Automated tests
+- [x] Handle missing values
+- [x] Remove duplicate rows
+- [x] Rename and drop columns
+- [x] Change data types
+- [x] Handle outliers
+- [x] Cleaning preview and confirmation
+- [x] Automated tests
 
-**Status: Planned**
+**Status: Completed**
 
 ### M4 - Data Visualization
-- [ ] Interactive charts with Plotly
-- [ ] Histogram and box plot
-- [ ] Bar and line charts
-- [ ] Scatter plots
-- [ ] Correlation heatmap
-- [ ] Chart customization
+- [x] Interactive charts with Plotly
+- [x] Histogram and box plot
+- [x] Bar and line charts
+- [x] Scatter plots
+- [x] Correlation heatmap
+- [x] Chart customization
+- [x] Automated tests
 
-**Status: Planned**
+**Status: Completed**
 
 ### M5 - Statistical Analysis
 - [ ] Correlation analysis
