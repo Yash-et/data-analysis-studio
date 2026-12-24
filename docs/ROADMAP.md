@@ -55,13 +55,13 @@ visualization, statistics, basic machine learning, and reporting.
 **Status: Completed**
 
 ### M5 - Statistical Analysis
-- [ ] Correlation analysis
-- [ ] Hypothesis testing
-- [ ] Distribution analysis
-- [ ] Confidence intervals
-- [ ] Automated tests
+- [x] Correlation analysis
+- [x] Hypothesis testing
+- [x] Distribution analysis
+- [x] Confidence intervals
+- [x] Automated tests
 
-**Status: Planned**
+**Status: Completed**
 
 ### M6 - Basic Machine Learning
 - [ ] Regression
