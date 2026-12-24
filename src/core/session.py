@@ -1,5 +1,7 @@
 import streamlit as st
+
 from src.core.dataset import Dataset
+
 
 def initialize_session() -> None:
     if "datasets" not in st.session_state:

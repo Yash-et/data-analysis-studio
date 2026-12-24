@@ -1,3 +1,4 @@
+import pandas as pd
 import streamlit as st
 
 from src.core.config import (
@@ -12,7 +13,6 @@ from src.core.session import (
     initialize_session,
 )
 from src.data.loader import load_dataframe
-
 
 st.set_page_config(
     page_title=f"Data Import | {APP_NAME}",
@@ -44,7 +44,7 @@ if uploaded_file is not None:
         add_dataset(dataset)
         st.success(f"Successfully imported {uploaded_file.name}")
 
-    except Exception as error:
+    except (ValueError, pd.errors.ParserError, OSError) as error:
         st.error(f"Unable to import file: {error}")
 
 datasets = st.session_state.datasets

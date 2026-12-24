@@ -1,7 +1,10 @@
 from io import BytesIO, StringIO
+
 import pandas as pd
 import pytest
-from src.data.loader import validate_file, load_dataframe
+
+from src.data.loader import load_dataframe, validate_file
+
 
 def test_validate_supported_file():
     for filename in [

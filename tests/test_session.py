@@ -8,6 +8,7 @@ from src.core.session import (
     initialize_session,
 )
 
+
 def setup_function():
     st.session_state.clear()
 
