@@ -64,13 +64,14 @@ visualization, statistics, basic machine learning, and reporting.
 **Status: Completed**
 
 ### M6 - Basic Machine Learning
-- [ ] Regression
-- [ ] Classification
-- [ ] Train/test split
-- [ ] Model evaluation
-- [ ] Prediction interface
+- [x] Regression
+- [x] Classification
+- [x] Train/test split
+- [x] Model evaluation
+- [x] Prediction interface
+- [x] Automated tests
 
-**Status: Planned**
+**Status: Completed**
 
 ### M7 - Reporting & Export
 - [ ] Analysis summary
